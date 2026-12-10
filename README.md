@@ -82,7 +82,7 @@ Requirements: PHP 8.4 (64-bit), Composer, MySQL 8 with InnoDB, PDO MySQL and Lar
 Clone and install:
 
 ```bash
-git clone https://github.com/SidraDevLab/inventory-management-system.git
+git clone https://github.com/sidraabdulaziz/inventory-management-system.git
 cd inventory-management-system
 composer install
 ```
@@ -117,4 +117,4 @@ This is a portfolio demonstration, not a production warehouse or accounting plat
 <h2 align="center">Let's Work Together</h2>
 <p align="center">PHP Development · Laravel Applications · Inventory & Business Software</p>
 <p align="center"><a href="https://www.fiverr.com/s/jyo2807">Hire me on Fiverr</a> · <a href="https://www.linkedin.com/in/sidra-abdul-aziz/">Connect on LinkedIn</a></p>
-<p align="center">Portfolio project by <a href="https://github.com/SidraDevLab">Sidra DevLab</a></p>
+<p align="center">Portfolio project by <a href="https://github.com/sidraabdulaziz">Sidra Aziz</a></p>

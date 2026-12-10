@@ -1,5 +1,5 @@
 {
-  "name": "sidradevlab/inventory-management-system",
+  "name": "sidraabdulaziz/inventory-management-system",
   "description": "Laravel multi-warehouse inventory portfolio demonstration",
   "type": "project",
   "require": {"php": "^8.4", "laravel/framework": "^13.0", "ext-pdo": "*", "ext-pdo_mysql": "*"},
